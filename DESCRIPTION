@@ -9,13 +9,12 @@ Authors@R: c(
       comment = c(ORCID = "0000-0002-9618-3774"))
   )
 Maintainer: Giulio Caravagna <gcaravagn@gmail.com>
-Description: This package provides an implementation for clone trees
-  that can be build of Cancer Cell Franctions (CCFs) clusters computed by
-  tumour subclonal deconvolution. This type of models can be used to study
-  the evolutionary trajectories of a tumour from bulk sequencing data.
-  This package provides functions to generate clone trees from 
-  the results of subclonal deconvolution analyses, to plot and summarise
-  trees.
+Description: ctree reconstructs tumour clone trees from clusters of cancer cell
+    fractions estimated by subclonal deconvolution of bulk sequencing data. It
+    uses measurements from one or more biopsies to identify plausible ancestry
+    relationships among tumour clones. The package provides routines to
+    generate, visualise and summarise clone trees for studies of tumour
+    evolution.
 License: GPL-3
 Encoding: UTF-8
 LazyData: true
