@@ -1,10 +1,9 @@
+[![Package CI](https://github.com/caravagnalab/ctree/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/ctree/actions/workflows/package-ci.yaml)
 
 # ctree <a href="https://caravagnalab.github.io/ctree/"><img src="man/figures/logo.png" align="right" height="139" /></a>
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/caravagnalab/ctree/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/ctree/actions)
-[![pkgdown](https://github.com/caravagnalab/ctree/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/ctree/actions/workflows/pkgdown.yaml)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-green.svg)](https://www.tidyverse.org/lifecycle/#stable)
 <!-- badges: end -->
